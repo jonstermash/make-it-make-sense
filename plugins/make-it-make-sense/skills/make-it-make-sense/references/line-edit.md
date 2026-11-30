@@ -27,6 +27,14 @@ This is distinct from two nearby constructions that stay. The **defensive** `X, 
 
 Same caution as the fragment tic: a deliberate `X, not Y` can be the writer's own voice. If it recurs in their published work, flag it rather than silently purge.
 
+## Write the "if" back into conditional imperatives
+
+`Do X, and you'll Y` is a command doing the job of an if-then. "Build the multitool version first, and you'll spend all your time solving for complexity" asks the reader to rebuild the missing "if" before the sentence makes sense, and the comma ends up splicing a command onto a prediction. Spoken, it works ("Touch that, and you'll get burned"). In writing it reads as punchy and slightly off, which is why models reach for it.
+
+**The fix:** restore the condition. "If you build the multitool version first, you'll spend all your time solving for complexity." Check the writer's own phrasing first; the original often already had the "if," and the draft dropped it.
+
+Leave a real command alone. "Pick one challenge" is an instruction, not a hidden condition. The tell is an imperative clause joined by ", and" to a prediction about what happens next.
+
 ## Cut the filler, keep the piece honest
 
 - **No unrequested pleasantries or decorative filler.** Greetings and asides addressed to the reader stay out unless the prompter asked for them. Same rule for filler dressed up as structure — an eyebrow (the small kicker line above a headline), parenthetical, footnote, or subtext line that adds personality but no information. Judge the content, not the form: a footnote that cites a source stays; one that makes a joke goes.
