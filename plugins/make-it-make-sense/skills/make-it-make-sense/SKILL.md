@@ -102,6 +102,7 @@ Does it read smoothly, out loud, with nothing dangling?
 
 - **Check every referent.** Cutting orphans references: after any cut or reorder, re-read every pronoun, "this/that/these," and definite article ("the playbook") and confirm the thing it names still exists. Same for heading→first-sentence seams and for narrative person — pick "I," "you," or the imperative and hold it. (`references/line-edit.md`)
 - **Mind the rhythm.** Break run-on sentences where they sprawl; don't overcorrect into stuttering fragments. But AI-stutter and a writer's deliberate punch look identical to a pattern-matcher — before smoothing a fragment, check it isn't the author's voice, and flag rather than silently fix. (`references/line-edit.md`)
+- **Write the "if" back in.** "Do X, and you'll Y" is a conditional dressed as a command; restore the condition: "If you do X, you'll Y." (`references/line-edit.md`)
 - **Cut the filler, keep the piece honest.** No unrequested pleasantries or decorative asides; keep scaffolding (cross-references, counts, "three questions" promises) in sync with the actual content; re-verify self-referential facts (round/word counts, "the version you're reading") that the editing itself invalidates; and for how-to content, make sure the reader can actually *start*. (`references/line-edit.md`)
 - **Keep process and meta out of the deliverable.** Change-logs, edit rationale, "(was slide 19)," "27 slides → 25" — those go in the message to the requester, not inside the artifact. The finished piece reads as if it were always the plan.
 

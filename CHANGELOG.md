@@ -26,6 +26,17 @@ to fetch.
   compare against, check 5 has nothing to measure and degrades to a skipped warning — a green
   build that checked nothing is worse than no check, because you stop looking.
 
+## [1.10.0]
+
+### Added
+- **`make-it-make-sense`: write the "if" back in.** A new line-pass check for the conditional
+  imperative — "Build the multitool version first, and you'll spend all your time solving for
+  complexity." It's a command splicing itself onto a prediction, and the reader has to rebuild the
+  missing "if" before the sentence lands. Spoken, it works; written, it reads punchy and slightly
+  off, which is why models reach for it. The fix restores the condition ("If you build…, you'll…"),
+  and real commands stay put: the tell is an imperative joined by ", and" to what happens next.
+  One line in SKILL.md, detail in `references/line-edit.md`.
+
 ## [1.9.0]
 
 ### Changed
